@@ -1,7 +1,7 @@
 {
   "aliases": {
     "minado": {
-      "script-ref": "https://gist.githubusercontent.com/lucaolive/1c38018c481210d8cd8d658348735d06/raw/b22efc304d92a741ce0c52d484853a65424d7918/minesweeper.kt",
+      "script-ref": "https://gist.githubusercontent.com/lucaolive/1c38018c481210d8cd8d658348735d06/raw/a748e0b2e19d12e5f1b1fbd9fd529e81d5cb5b2f/minesweeper.kt",
       "description": "Campo Minado em Kotlin"
     }
   }
